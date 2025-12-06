@@ -1,0 +1,19 @@
+# Ignore backend environment file
+backend/.env
+
+# Python
+backend/.venv/
+**/__pycache__/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS files
+.DS_Store
+
+# Environment config files anywhere
+*.env
+
+# Logs
+*.log

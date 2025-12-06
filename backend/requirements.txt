@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain
+openai
+sentence-transformers
+scikit-learn
+numpy
+scipy
+typing_extensions
+joblib
+requests
+torch
